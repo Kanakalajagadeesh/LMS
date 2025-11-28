@@ -1,0 +1,141 @@
+.register-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  color: white;
+  padding: 40px 20px;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+.register-container {
+  width: 100%;
+  max-width: 800px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  padding: 40px 50px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+  transition: all 0.3s ease-in-out;
+}
+
+.register-container:hover {
+  box-shadow: 0 10px 30px rgba(255, 255, 255, 0.08);
+}
+
+/* 🟡 Toggle role buttons */
+.toggle-role {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 10px;
+  padding: 5px;
+  transition: all 0.3s ease-in-out;
+}
+
+.toggle-role .MuiToggleButton-root {
+  color: white;
+  border: none;
+  border-radius: 8px !important;
+  padding: 10px 25px;
+  text-transform: capitalize;
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: all 0.25s ease-in-out;
+}
+
+/* 🔆 Active toggle = Yellow background */
+.toggle-role .Mui-selected {
+  background-color: #ffeb3b !important;
+  color: #000 !important;
+  box-shadow: 0 0 15px rgba(255, 235, 59, 0.6);
+}
+
+/* 🧩 Form layout */
+.register-form {
+  display: grid;
+  grid-template-areas:
+    "firstname firstname middlename middlename"
+    "lastname lastname email email"
+    "phone phone batch batch"
+    "password password confirmpassword confirmpassword"
+    "register register register register";
+  gap: 20px;
+  width: 100%;
+}
+
+.MuiTextField-root {
+  width: 100%;
+}
+
+/* 🚀 Register button styling */
+.MuiButton-contained {
+  margin-top: 15px;
+  padding: 12px 0;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 10px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  transition: all 0.3s ease-in-out;
+  grid-area: register;
+}
+
+.MuiButton-contained:hover {
+  background: linear-gradient(135deg, #ffeb3b, #facc15);
+  color: black;
+  transform: translateY(-2px);
+  box-shadow: 0 0 20px rgba(255, 235, 59, 0.6);
+}
+
+/* ✨ Animations & focus improvements */
+.MuiOutlinedInput-root.Mui-focused fieldset {
+  border-color: #60a5fa !important;
+  box-shadow: 0 0 8px rgba(96, 165, 250, 0.5);
+}
+
+/* 📱 Responsive */
+@media (max-width: 768px) {
+  .register-form {
+    grid-template-areas:
+      "firstname firstname"
+      "middlename middlename"
+      "lastname lastname"
+      "email email"
+      "phone phone"
+      "batch batch"
+      "password password"
+      "confirmpassword confirmpassword"
+      "register register";
+  }
+
+  .register-container {
+    padding: 30px 20px;
+  }
+}
+
+.light-rays-bg{
+  position: fixed;
+  top : 0;
+  left: 0;
+  right: 0;
+  height: auto;
+  z-index: -1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.toast{
+  position: fixed;
+  bottom : 10px;
+  left: 10px;
+}

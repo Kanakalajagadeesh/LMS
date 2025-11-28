@@ -1,0 +1,67 @@
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 1.3em;
+    background-color: black;
+    color : white;
+    position: fixed;
+    top:0;
+    left: 0;
+    height: 60px;
+    width: 100%;
+    padding : 10px 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+}
+
+header .image-logo{
+    width: 90px;
+    height: inherit ;
+    overflow: hidden;
+}
+
+header img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+header .navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap : 10px;
+}
+
+header .nav-link{
+    text-decoration: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+    color : inherit;
+}
+
+header .nav-link:hover{
+    color : yellow;
+}
+
+header .active{
+    color : yellow;
+    border-bottom: 3px solid yellow;
+}
+
+header button.nav-link {
+  border: none;
+  cursor: pointer;
+  color: white;
+  font-size: inherit;
+  padding: 8px 12px;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+header .nav-link:hover{
+    background-color: rgba(128, 128, 128, 0.233);
+}
+

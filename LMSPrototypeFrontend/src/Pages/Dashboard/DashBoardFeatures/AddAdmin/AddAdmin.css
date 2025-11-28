@@ -1,0 +1,27 @@
+.addAdmin{
+    color : white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap : 10px;
+}
+
+.addAdmin .title-section{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.addAdmin .title-section .filters button{
+    font-size: .8em;
+    color: yellow;
+    display: flex;
+    gap : 5px;
+    align-items: center;
+    width: 100%;
+}
+
+.addAdmin .title-section button:hover{
+    color : white;
+}
